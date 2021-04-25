@@ -1,1 +1,1 @@
-GET /api/1/version
+[GET version](http://github.com)
