@@ -1,1 +1,1 @@
-[GET version](http://github.com)
+[GET version](https://github.com/bmiller/ezbeq/wiki/GET--version)
