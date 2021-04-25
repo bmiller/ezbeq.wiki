@@ -25,7 +25,7 @@ EXAMPLE:
 </details>
 
 <details>
-  <summary>load - loads a BEQ to the slot. Command key is optional.</summary>
+  <summary>load - loads a BEQ to the slot.</summary>
  
 ```json
 PARAMS:
