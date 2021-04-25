@@ -2,7 +2,10 @@
 
 Returns the version number of the ezBEQ server
 
-RETURN:
+### RETURN:  
+    version - version number of the server
+
+### EXAMPLE:
 ```json
-	{"version": "0.3.9\n"}
+    {"version": "0.3.9\n"}
 ```
