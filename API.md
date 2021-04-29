@@ -1,1 +1,0 @@
-[GET version](https://github.com/bmiller/ezbeq/wiki/GET--version)
